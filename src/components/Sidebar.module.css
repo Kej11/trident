@@ -1,0 +1,469 @@
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: var(--color-primary);
+  color: var(--color-text-on-dark);
+  overflow: hidden;
+  will-change: width;
+  transition: width 220ms var(--ease-emphasis);
+}
+
+.collapsed {
+  align-items: stretch;
+}
+
+.header {
+  padding: 20px 18px 16px;
+  border-bottom: 1px solid rgba(194, 242, 234, 0.12);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.newThreadButton {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid rgba(194, 242, 234, 0.16);
+  border-radius: 12px;
+  background: rgba(194, 242, 234, 0.06);
+  color: var(--color-text-on-dark);
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform 180ms var(--ease-emphasis);
+}
+
+.newThreadButton:hover {
+  background: rgba(194, 242, 234, 0.1);
+  border-color: rgba(194, 242, 234, 0.24);
+}
+
+.newThreadButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring-dark);
+}
+
+.newThreadButton:active {
+  transform: translateY(1px) scale(0.988);
+}
+
+.newThreadIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.iconButton {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(194, 242, 234, 0.16);
+  border-radius: 10px;
+  background: rgba(194, 242, 234, 0.04);
+  color: var(--color-text-on-dark);
+  font-size: 18px;
+  line-height: 1;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform 180ms var(--ease-emphasis);
+}
+
+.iconButton:hover {
+  background: rgba(194, 242, 234, 0.08);
+  border-color: rgba(194, 242, 234, 0.24);
+}
+
+.iconButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring-dark);
+}
+
+.iconButton:active {
+  transform: scale(0.96);
+}
+
+.iconButton:disabled {
+  cursor: default;
+  opacity: 0.74;
+}
+
+.iconButton:disabled:hover {
+  background: rgba(194, 242, 234, 0.04);
+  border-color: rgba(194, 242, 234, 0.16);
+}
+
+.sidebarIcon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.sidebarIconFrame {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  opacity: 0.72;
+}
+
+.sidebarIconRail {
+  fill: currentColor;
+  opacity: 0.92;
+}
+
+.sidebarIconDivider {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  opacity: 0.72;
+}
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(194, 242, 234, 0.26) transparent;
+}
+
+.nav::-webkit-scrollbar {
+  width: 10px;
+}
+
+.nav::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+  background-color: rgba(194, 242, 234, 0.24);
+}
+
+.nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 18px;
+  border-top: 1px solid rgba(194, 242, 234, 0.12);
+  background: rgba(4, 25, 31, 0.16);
+}
+
+.menuButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 12px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: rgba(194, 242, 234, 0.76);
+  font-size: 13px;
+  line-height: 1.35;
+  font-weight: 500;
+  text-align: left;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform 180ms var(--ease-emphasis);
+}
+
+.menuButton:hover {
+  background: rgba(194, 242, 234, 0.04);
+  color: var(--color-text-on-dark);
+}
+
+.menuButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring-dark);
+}
+
+.menuButton:active {
+  transform: translateY(1px) scale(0.992);
+}
+
+.menuActive {
+  background: rgba(194, 242, 234, 0.08);
+  border-color: rgba(194, 242, 234, 0.12);
+  color: var(--color-text-on-dark);
+}
+
+.dropdownIcon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.76;
+}
+
+.connectionDot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--color-secondary);
+}
+
+.threadList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-left: 8px;
+  overflow: hidden;
+}
+
+.threadRow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 10px;
+  color: rgba(194, 242, 234, 0.62);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform 180ms var(--ease-emphasis);
+}
+
+.threadRow:hover {
+  background: rgba(194, 242, 234, 0.04);
+  color: rgba(194, 242, 234, 0.9);
+}
+
+.threadRow:active {
+  transform: translateY(1px);
+}
+
+.threadActive {
+  color: var(--color-text-on-dark);
+  background: rgba(194, 242, 234, 0.05);
+  border-color: rgba(194, 242, 234, 0.12);
+}
+
+.threadButton {
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+
+.threadButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring-dark);
+}
+
+.threadMeta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.threadTitle {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+.threadStatus {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 7px;
+  border: 1px solid rgba(126, 228, 208, 0.18);
+  border-radius: 999px;
+  background: rgba(126, 228, 208, 0.14);
+  color: rgba(194, 242, 234, 0.86);
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.threadStatusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #7ee4d0;
+}
+
+.threadStatusDotRunning {
+  background: #57d88f;
+}
+
+.threadDeleteButton {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: rgba(194, 242, 234, 0.48);
+  font-size: 15px;
+  line-height: 1;
+  opacity: 0;
+  transition:
+    opacity var(--transition-fast),
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.threadDeleteIcon {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.threadRow:hover .threadDeleteButton,
+.threadActive .threadDeleteButton {
+  opacity: 1;
+}
+
+.threadDeleteButton:hover {
+  background: rgba(194, 242, 234, 0.06);
+  color: var(--color-text-on-dark);
+}
+
+.threadDeleteButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring-dark);
+}
+
+.brandLockup {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-on-dark);
+}
+
+.brandMark {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: block;
+  object-fit: contain;
+}
+
+.brandWordmark {
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.footerActionButton {
+  flex-shrink: 0;
+}
+
+.settingsIcon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.collapsed .header {
+  padding: 16px 12px;
+}
+
+.collapsed .nav {
+  padding: 12px 10px;
+}
+
+.collapsed .newThreadButton {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.collapsed .menuButton {
+  padding: 12px 0;
+  justify-content: center;
+  text-align: center;
+}
+
+.collapsed .footer {
+  padding: 12px 10px 14px;
+  gap: 10px;
+}
+
+.collapsed .brandMark {
+  width: 20px;
+  height: 20px;
+}
+
+.collapsed .brandWordmark {
+  display: none;
+}
+
+.collapsed .footerActionButton {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+}
+
+.collapsed .settingsIcon {
+  width: 13px;
+  height: 13px;
+}

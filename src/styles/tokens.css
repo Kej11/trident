@@ -1,0 +1,54 @@
+:root {
+  --font-active: "Satoshi", sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --color-primary-dark: #04191f;
+  --color-primary: #0b2f3a;
+  --color-primary-deep: #134455;
+  --color-primary-mid: #1d6070;
+  --color-secondary: #1a8c72;
+  --color-secondary-light: #29bfa0;
+  --color-accent-surf: #7ee4d0;
+  --color-accent-mist: #c2f2ea;
+
+  --color-bg: #f2f9f6;
+  --color-surface: #d5e8e4;
+  --color-card: #ffffff;
+  --color-card-muted: #f8fcfa;
+  --color-border: #a8c8c2;
+  --color-border-soft: rgba(168, 200, 194, 0.52);
+
+  --color-text-body: #1d3a3a;
+  --color-text-muted: #3a6060;
+  --color-text-hint: #6a9a94;
+  --color-text-on-dark: #c2f2ea;
+
+  --bubble-user-bg: #0b2f3a;
+  --bubble-user-text: #c2f2ea;
+  --bubble-agent-bg: #ffffff;
+  --bubble-agent-text: #1d3a3a;
+  --bubble-agent-border: #d5e8e4;
+
+  --color-chip-light: rgba(213, 232, 228, 0.82);
+
+  --background: var(--color-card);
+  --foreground: var(--color-text-body);
+  --card: var(--color-card);
+  --card-foreground: var(--color-text-body);
+  --muted: var(--color-card-muted);
+  --muted-foreground: var(--color-text-muted);
+  --border: var(--color-border);
+  --input: var(--color-border);
+  --primary: var(--color-primary);
+  --primary-foreground: var(--color-text-on-dark);
+  --radius: 0.625rem;
+
+  --focus-ring-light: 0 0 0 3px rgba(26, 140, 114, 0.16);
+  --focus-ring-dark: 0 0 0 3px rgba(126, 228, 208, 0.18);
+
+  --sidebar-width: 272px;
+  --window-min-width: 1024px;
+
+  --transition-fast: 180ms ease;
+  --ease-emphasis: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

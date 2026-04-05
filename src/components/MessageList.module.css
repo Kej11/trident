@@ -1,0 +1,13 @@
+.list {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 26px clamp(64px, 8vw, 152px) 18px;
+}
+
+.column {
+  width: min(100%, 920px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
